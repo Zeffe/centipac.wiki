@@ -15,3 +15,6 @@ Develop a database program to manage the general operations of a Family Entertai
 
 # Installing
 
+Installation can be done by running the included "CentipacSetup.msi" file then following the directions in the installation wizard.
+
+// ADD PICTURES OF INSTALLATION WIZARD HERE.
