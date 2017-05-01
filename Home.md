@@ -10,3 +10,8 @@ Develop a database program to manage the general operations of a Family Entertai
 * Generate/print weekly schedule reports
 * Enter attendance of customers
 * Enter/track, generate, and print report(s) showing customer attendance by time of day (AM/PM) and day of week
+
+***
+
+# Installing
+
