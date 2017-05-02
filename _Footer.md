@@ -1,1 +1,1 @@
-## Home * Help
+## Home • Help
