@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/Zeffe/centipac/wiki)
 * [Information](https://github.com/Zeffe/centipac/wiki/Centipac)
 * [Installation](https://github.com/Zeffe/centipac/wiki/Installing)
 
