@@ -3,4 +3,4 @@
 * [Installation](https://github.com/Zeffe/centipac/wiki/Installing)
 
 #  [Help / How-Tos](https://github.com/Zeffe/centipac/wiki/Help)
-* asdf
+* [Adding a Customer](https://github.com/Zeffe/centipac/wiki/Adding-a-Customer)
