@@ -3,7 +3,9 @@
 * [Installation](https://github.com/Zeffe/centipac/wiki/Installing)
 
 #  [Help / How-Tos](https://github.com/Zeffe/centipac/wiki/Help)
+## Employee Tutorials
 * [Adding a Customer](https://github.com/Zeffe/centipac/wiki/Adding-a-Customer)
 * [Editing a Customer](https://github.com/Zeffe/centipac/wiki/Editing-a-Customer)
 * [Deleting a Customer](https://github.com/Zeffe/centipac/wiki/Deleting-a-Customer)
 * [Changing the Theme](https://github.com/Zeffe/centipac/wiki/Changing-the-Theme)
+## Manager Tutorials
