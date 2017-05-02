@@ -14,3 +14,12 @@ Centipac is a small point of sales type system created for the Coding & Programm
 ![](https://i.gyazo.com/0f3f09b0c24feaf0597710bd145aceb5.png)
 ![](https://i.gyazo.com/6323bf6473de3cf80bc4d04d9f88139b.png)
 ![](https://i.gyazo.com/a5b7613d1e7c10f7d3a2086ca84b377f.png)
+
+## Settings Window
+![](https://i.gyazo.com/ffe9a3cbb8381277b96142710cf8e983.png)
+
+## Manager Window
+![](https://i.gyazo.com/efed5147ad58656793026f3ecca28472.png)
+![](https://i.gyazo.com/eba77b5b6414a0d1f751ff204df2af1b.png)
+![](https://i.gyazo.com/acf7cb2eae6ff99f746a5e4108c4cb25.png)
+![](https://i.gyazo.com/1b9ebc40e155d640d455c4781f2ceee8.png)
