@@ -1,1 +1,1 @@
-## Home • Help
+# [Home](https://github.com/Zeffe/centipac/wiki) • [Help](https://github.com/Zeffe/centipac/wiki/Help)
