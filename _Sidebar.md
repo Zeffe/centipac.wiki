@@ -4,3 +4,4 @@
 
 #  [Help / How-Tos](https://github.com/Zeffe/centipac/wiki/Help)
 * [Adding a Customer](https://github.com/Zeffe/centipac/wiki/Adding-a-Customer)
+* [Editing a Customer](https://github.com/Zeffe/centipac/wiki/Editing-a-Customer)
