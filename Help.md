@@ -7,5 +7,4 @@
 * [Changing the Theme](https://github.com/Zeffe/centipac/wiki/Changing-the-Theme) - Customize the Centipac interface with preset color schemes.
 
 ## Manager Tutorials
-
-# FAQ
+* [Opening the Manager Window](https://github.com/Zeffe/centipac/wiki/Opening-the-Manager-Window) - How to open the window that will be used for every tutorial in this subcategory.
