@@ -11,4 +11,4 @@
 * [Manager Tutorials](https://github.com/Zeffe/centipac/wiki/Help)
 
 # [Documentation](https://github.com/Zeffe/centipac/wiki/Documentation)
-* [Sandcastle Documentation](https://centipacapp.azurewebsites.net)
+* [Centipac Documentation](https://centipacapp.azurewebsites.net)
