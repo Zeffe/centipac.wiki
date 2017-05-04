@@ -23,3 +23,8 @@ Generating a customer report is very simple. It will require that you [open the 
 5. Click the "Enlarge" button to open the report in another window. (this will require you to choose the date range and click Generate again.)
 
 ![](https://i.gyazo.com/d7d1d69e1d0d06de4d319f960eeb5447.png)
+
+***
+
+## How to Print a Report
+## How to Export a Report
