@@ -11,3 +11,4 @@
 * [Print a Report](https://github.com/Zeffe/centipac/wiki/Print-a-Report) - How to print a customer report or schedule report.
 * [Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report) - How to export a customer report or schedule report to either Excel, Word, or PDF formats.
 * [Generate a Customer Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Customer-Report) - Learn how to generate a report of customer information over a given date range.
+* [Generate a Schedule Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Schedule-Report) - Learn how to generate a report of the hours each employee works for the current week.
