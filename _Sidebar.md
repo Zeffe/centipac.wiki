@@ -9,3 +9,6 @@
 * [Deleting a Customer](https://github.com/Zeffe/centipac/wiki/Deleting-a-Customer)
 * [Changing the Theme](https://github.com/Zeffe/centipac/wiki/Changing-the-Theme)
 * [Manager Tutorials](https://github.com/Zeffe/centipac/wiki/Help)
+
+# [Documentation](https://github.com/Zeffe/centipac/wiki/Documentation)
+* [Sandcastle Documentation](https://centipacapp.azurewebsites.net)
