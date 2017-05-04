@@ -1,6 +1,6 @@
 # Generate a Customer Report
 
-Generating a customer report is very simple. It will require that you [open the manager window](https://github.com/Zeffe/centipac/wiki/Opening-the-Manager-Window) and that you already have customers in the database.
+Generating a customer report is very simple. It will require that you [open the manager window](https://github.com/Zeffe/centipac/wiki/Opening-the-Manager-Window) and that you already have customers in the database. This report can be [exported](https://github.com/Zeffe/centipac/wiki/Export-a-Report) or [printed](https://github.com/Zeffe/centipac/wiki/Print-a-Report).
 
 ***
 
