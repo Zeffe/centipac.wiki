@@ -4,7 +4,7 @@ Schedule reports can be generated to show a table that displays the hours that e
 
 ***
 
-1. After [opening the manager window](https://github.com/Zeffe/centipac/wiki/Opening-the-Manager-Window) you will navigate to the "Schedule Report" tab on the far right. After opening the tab the report will be automatically generated. (Note: it will present changes made on the "Schedule" tab).
+1. After [opening the manager window](https://github.com/Zeffe/centipac/wiki/Opening-the-Manager-Window) you will navigate to the "Schedule Report" tab on the far right. After opening the tab the report will be automatically generated. ([Note: it will present changes made on the "Schedule" tab](https://github.com/Zeffe/centipac/wiki/Editing-the-Schedule)).
 
 ![](https://i.gyazo.com/1b9ebc40e155d640d455c4781f2ceee8.png)
 
