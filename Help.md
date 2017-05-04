@@ -8,4 +8,5 @@
 
 ## Manager Tutorials
 * [Opening the Manager Window](https://github.com/Zeffe/centipac/wiki/Opening-the-Manager-Window) - How to open the window that will be used for every tutorial in this subcategory.
+* [Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report) - How to export a customer report or schedule report to either Excel, Word, or PDF formats.
 * [Generate a Customer Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Customer-Report) - Learn how to generate a report of customer information over a given date range.
