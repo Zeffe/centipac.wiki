@@ -26,3 +26,9 @@ Centipac can be used to keep track of the hours that an employee will work. Thes
 5. Right click a slider to delete that shift.
 
 ![](https://i.gyazo.com/a1a4b9218cb507487fb72a32efcadb68.png)
+
+***
+
+# Related
+
+### [Generate a Schedule Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Schedule-Report)
