@@ -21,4 +21,4 @@ Centipac can be used to keep track of the hours that an employee will work. Thes
 
 4. Use the sliders to set an employee's hours for a given day, change the day with the drop down in the top right.
 
-![](https://i.gyazo.com/2f972b4fd69fa4ee38156800fbc7f787.mp4)
+![](https://i.gyazo.com/b709c8191eccdf9df2ad9ed5ac38c3cd.gif)
