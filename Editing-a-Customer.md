@@ -27,3 +27,9 @@ Right clicking in an open edit tab will give you the option to close that tab.
 Right clicking any tab on the top tab selector will give you the option to close all extra opened tabs.
 
 ![](https://i.gyazo.com/f960f5b2ebb037fcfa7af7a824cc8673.png)
+
+***
+
+# Related
+
+### [Generate a Customer Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Customer-Report)
