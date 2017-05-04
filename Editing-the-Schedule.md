@@ -18,3 +18,7 @@ Centipac can be used to keep track of the hours that an employee will work. Thes
 * "View Report" - Changes tab to "Schedule Report" tab. See: [Generate a Schedule Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Schedule-Report)
 
 ![](https://i.gyazo.com/0a75d142eca0be19d8925c34bdea8b2d.png)
+
+4. Use the sliders to set an employee's hours for a given day, change the day with the drop down in the top right.
+
+![](https://i.gyazo.com/2f972b4fd69fa4ee38156800fbc7f787.mp4)
