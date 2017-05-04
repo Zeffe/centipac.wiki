@@ -16,3 +16,12 @@ Centipac makes use of two reports (customer report and schedule report). Both of
 
 ![](https://i.gyazo.com/962169eefb49325cb9728e28c3908587.png)
 
+***
+
+# View Print Layout
+
+Next to the print icon in the top bar of the report is the print layout button, this can be toggled to view a preview of what will be printed. Click it once to view the preview, click it again to switch back.
+
+![](https://i.gyazo.com/83e91fc9b379946b48d726ef42212922.png)
+
+![](https://i.gyazo.com/98c7ece4fa78482989a1fd83e297c81a.png)
