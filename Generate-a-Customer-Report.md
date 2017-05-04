@@ -29,7 +29,7 @@ Generating a customer report is very simple. It will require that you [open the 
 # Related
 
 ### [Adding a Customer](https://github.com/Zeffe/centipac/wiki/Adding-a-Customer)
-## [Editing a Customer](https://github.com/Zeffe/centipac/wiki/Editing-a-Customer)
-## [Deleting a Customer](https://github.com/Zeffe/centipac/wiki/Deleting-a-Customer)
-## [How to Print a Report](https://github.com/Zeffe/centipac/wiki/Print-a-Report)
-## [How to Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report)
+### [Editing a Customer](https://github.com/Zeffe/centipac/wiki/Editing-a-Customer)
+### [Deleting a Customer](https://github.com/Zeffe/centipac/wiki/Deleting-a-Customer)
+### [How to Print a Report](https://github.com/Zeffe/centipac/wiki/Print-a-Report)
+### [How to Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report)
