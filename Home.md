@@ -4,3 +4,4 @@
 ## [Download](https://github.com/Zeffe/centipac/raw/master/CentipacSetup/Debug/CentipacSetup.msi)
 ## [Installation](https://github.com/Zeffe/centipac/wiki/Installing)
 ## [Help / How-Tos](https://github.com/Zeffe/centipac/wiki/Help)
+## [Documentation](https://github.com/Zeffe/centipac/wiki/Documentation)
