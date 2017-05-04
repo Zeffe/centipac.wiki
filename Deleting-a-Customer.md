@@ -16,6 +16,8 @@ Deleting customers is very simple and done very similarly to editing a customer.
 
 ![](https://i.gyazo.com/83dc7ea2c49571d03fa61df8b1289772.png)
 
+***
 
+# Related
 
-
+### [Generate a Customer Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Customer-Report)
