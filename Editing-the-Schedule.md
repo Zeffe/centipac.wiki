@@ -16,4 +16,5 @@ Centipac can be used to keep track of the hours that an employee will work. Thes
 * "Save" - Saves changes made and uploads the changes to the database.
 * "Reload" - Gets the schedule from the server and deletes any changes that have been made.
 * "View Report" - Changes tab to "Schedule Report" tab. See: [Generate a Schedule Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Schedule-Report)
+
 ![](https://i.gyazo.com/0a75d142eca0be19d8925c34bdea8b2d.png)
