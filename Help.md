@@ -12,3 +12,4 @@
 * [Generate a Schedule Report](https://github.com/Zeffe/centipac/wiki/Generate-a-Schedule-Report) - Learn how to generate a report of the hours each employee works for the current week.
 * [Print a Report](https://github.com/Zeffe/centipac/wiki/Print-a-Report) - How to print a customer report or schedule report.
 * [Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report) - How to export a customer report or schedule report to either Excel, Word, or PDF formats.
+* [Editing the Schedule](https://github.com/Zeffe/centipac/wiki/Editing-the-Schedule) - How to edit the schedule of what employees work for the week.
