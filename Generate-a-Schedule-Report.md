@@ -12,3 +12,9 @@ Schedule reports can be generated to show a table that displays the hours that e
 
 ![](https://i.gyazo.com/58dc6a4beaacdc61b53cfe7ecbec64fb.png)
 
+***
+
+# Related
+
+## [How to Print a Report](https://github.com/Zeffe/centipac/wiki/Print-a-Report)
+## [How to Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report)
