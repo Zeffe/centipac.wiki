@@ -26,5 +26,5 @@ Generating a customer report is very simple. It will require that you [open the 
 
 ***
 
-## How to Print a Report
-## How to Export a Report
+## [How to Print a Report](https://github.com/Zeffe/centipac/wiki/Print-a-Report)
+## [How to Export a Report](https://github.com/Zeffe/centipac/wiki/Export-a-Report)
