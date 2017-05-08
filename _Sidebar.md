@@ -13,3 +13,4 @@
 # [Documentation](https://github.com/Zeffe/centipac/wiki/Documentation)
 * [Centipac Documentation](https://centipacapp.azurewebsites.net)
 
+# [Download](https://github.com/Zeffe/centipac/raw/master/CentipacSetup/Debug/CentipacSetup.msi)
